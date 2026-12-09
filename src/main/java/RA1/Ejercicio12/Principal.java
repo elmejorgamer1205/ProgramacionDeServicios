@@ -10,6 +10,7 @@ public class Principal {
             return;
         }
 
+        String classpath = System.getProperty("java.class.path");
         long limite = Long.parseLong(args[0]);
         int numTrabajadores = 4;
         long tamanoBloque = limite / numTrabajadores;
@@ -22,9 +23,9 @@ public class Principal {
                 long finIntervalo = (i == numTrabajadores - 1) ? limite : (inicioIntervalo + tamanoBloque - 1);
 
                 procesos.add(new ProcessBuilder(
-                        "java", "Trabajador",
+                        "java", "-cp", classpath, Trabajador.class.getName(),
                         String.valueOf(inicioIntervalo), String.valueOf(finIntervalo)
-                ).start());
+                ).redirectError(ProcessBuilder.Redirect.INHERIT).start());
             }
 
             long totalPares = 0, totalImpares = 0, sumaTotal = 0;

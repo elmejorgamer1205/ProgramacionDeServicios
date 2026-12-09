@@ -1,12 +1,10 @@
 package RA1.Reto;
 
-
 import java.io.BufferedReader;
 import java.io.File;
 import java.io.InputStreamReader;
 import java.util.ArrayList;
 import java.util.List;
-
 
 public class PrincipalReto {
     public static void main(String[] args) {
@@ -30,14 +28,13 @@ public class PrincipalReto {
         List<Process> procesosEnEjecucion = new ArrayList<>();
         String classpath = System.getProperty("java.class.path");
 
-
         try {
             for (int i = 0; i < numProcesos; i++) {
                 List<String> comando = new ArrayList<>();
                 comando.add("java");
                 comando.add("-cp");
                 comando.add(classpath);
-                comando.add("RetoFinal.TrabajadorArchivos");
+                comando.add(TrabajadorArchivos.class.getName());
                 boolean tieneArchivos = false;
                 for (int j = i; j < archivos.length; j += numProcesos) {
                     comando.add(archivos[j].getAbsolutePath());
@@ -66,7 +63,6 @@ public class PrincipalReto {
                 }
             }
             long tiempoTotal = System.currentTimeMillis() - tiempoInicio;
-
 
             System.out.println("\n========== RESUMEN ==========");
             System.out.println("Archivos procesados: " + totalArchivos);
