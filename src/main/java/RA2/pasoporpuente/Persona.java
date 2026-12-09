@@ -1,4 +1,4 @@
-package pasoporpuente;
+package RA2.pasoporpuente;
 
 import java.lang.Runnable;
 import java.util.Random;
