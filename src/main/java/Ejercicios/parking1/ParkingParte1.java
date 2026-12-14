@@ -1,4 +1,4 @@
-package RA2.parking1;
+package Ejercicios.parking1;
 
 import java.util.concurrent.Semaphore;
 import java.util.concurrent.ThreadLocalRandom;

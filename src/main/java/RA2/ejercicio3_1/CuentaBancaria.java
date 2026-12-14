@@ -1,4 +1,4 @@
-package Ejercicios.ejercicio3_1;
+package RA2.ejercicio3_1;
 
 /** Cuenta compartida con operación insegura para ilustrar carreras y retirada segura. */
 public class CuentaBancaria {

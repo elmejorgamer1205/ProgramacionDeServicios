@@ -1,4 +1,4 @@
-package Ejercicios.ejercicio4_1;
+package RA2.ejercicio4_1;
 
 /** Ejemplo de interbloqueo y corrección mediante orden global de adquisición. */
 public class DeadlockEjemplo {

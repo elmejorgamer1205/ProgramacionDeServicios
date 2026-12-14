@@ -1,4 +1,4 @@
-package Ejercicios.ejercicio1_2;
+package RA2.ejercicio1_2;
 
 /** Ejecuta los ejemplos de creación de hilos del ejercicio 1.2. */
 public class Main {

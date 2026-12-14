@@ -1,4 +1,4 @@
-package Ejercicios.ejercicio2_1;
+package RA2.ejercicio2_1;
 
 /** Muestra los estados principales de un hilo durante su ciclo de vida. */
 public class EstadosHilo {

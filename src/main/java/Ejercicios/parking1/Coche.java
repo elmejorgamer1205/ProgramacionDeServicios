@@ -1,4 +1,4 @@
-package RA2.parking1;
+package Ejercicios.parking1;
 
 import java.lang.Runnable;
 import java.util.Arrays;

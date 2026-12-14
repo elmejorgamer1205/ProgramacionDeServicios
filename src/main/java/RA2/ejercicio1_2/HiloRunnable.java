@@ -1,4 +1,4 @@
-package Ejercicios.ejercicio1_2;
+package RA2.ejercicio1_2;
 
 /** Tarea de hilo creada mediante la interfaz {@link Runnable}. */
 public class HiloRunnable implements Runnable {

@@ -1,4 +1,4 @@
-package Ejercicios.ejercicio3_2;
+package RA2.ejercicio3_2;
 
 import java.util.ArrayDeque;
 import java.util.Queue;

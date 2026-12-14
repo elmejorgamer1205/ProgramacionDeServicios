@@ -1,4 +1,4 @@
-package RA2.pasoporpuente;
+package Ejercicios.pasoporpuente;
 
 enum Sentido {
     NORTE_SUR("Norte -> Sur"),

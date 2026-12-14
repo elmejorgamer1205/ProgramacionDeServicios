@@ -1,4 +1,4 @@
-package Ejercicios.ejercicio2_2;
+package RA2.ejercicio2_2;
 
 /** Compara duración y orden de finalización con distintas prioridades. */
 public class PrioridadesHilos {

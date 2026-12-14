@@ -1,4 +1,4 @@
-package Ejercicios.ejercicio1_2;
+package RA2.ejercicio1_2;
 
 /** Hilo creado mediante herencia de {@link Thread}. */
 public class HiloThread extends Thread {

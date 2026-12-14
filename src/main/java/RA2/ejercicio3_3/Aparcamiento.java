@@ -1,4 +1,4 @@
-package Ejercicios.ejercicio3_3;
+package RA2.ejercicio3_3;
 
 import java.util.concurrent.Semaphore;
 import java.util.concurrent.ThreadLocalRandom;

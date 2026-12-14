@@ -1,4 +1,4 @@
-package Ejercicios.ejercicio1_3;
+package RA2.ejercicio1_3;
 
 import java.util.Scanner;
 
